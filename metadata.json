@@ -1,0 +1,6 @@
+{
+  "name": "WebP Studio Pro",
+  "description": "Professional high-speed batch image converter to WebP format, featuring customizable compression, instant downloads, and history analytics dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
